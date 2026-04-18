@@ -1,0 +1,11 @@
+ST-RoadIndex benchmark results
+Network source : osmnx:Kent, Ohio, USA
+Segments       : 80,000
+Queries        : 30
+Generated at   : 2026-04-18T00:17:32
+
+Method                         Build (s)    Avg Q (ms)    Std (ms)     Avg Nodes     Pruning
+--------------------------------------------------------------------------------------------
+LinearScan                         0.000        14.304       1.875       80000.0        0.0%
+STR-tree                           0.292         1.467       0.812        4205.8       94.7%
+ST-RoadIndex (leaves=1600)         0.887         0.944       0.795         227.0       45.0%
